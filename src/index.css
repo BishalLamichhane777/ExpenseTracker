@@ -1,0 +1,180 @@
+body {
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 1.25rem 1rem;
+  box-sizing: border-box;
+  background-color: #14532d;
+}
+
+.navbar-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+.money-tracker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.balance-box,
+.expense-money-tracker-box,
+.income-money-tracker-box {
+  box-sizing: border-box;
+  width: min(100%, 18rem);
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 8%);
+}
+
+.balance-amount {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.transaction-button {
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background-color: #14532d;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.transaction-button:hover {
+  background-color: #166534;
+}
+
+.transaction-form {
+  display: grid;
+  gap: 0.9rem;
+  box-sizing: border-box;
+  width: min(100%, 22rem);
+  padding: 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 8%);
+}
+
+.transaction-input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+.transaction-input:focus {
+  border-color: #15803d;
+  outline: 2px solid rgb(21 128 61 / 20%);
+}
+
+.transaction-form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.transaction-done-button {
+  background-color: #4b5563;
+}
+
+.transaction-done-button:hover {
+  background-color: #374151;
+}
+
+.money-tracker-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.money-tracker-summary p {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.expense-money-tracker-box {
+  color: #b91c1c;
+  background-color: #fef2f2;
+}
+
+.income-money-tracker-box {
+  color: #15803d;
+  background-color: #f0fdf4;
+}
+
+.transactions {
+  box-sizing: border-box;
+  width: min(100% - 2rem, 36rem);
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 8%);
+  text-align: center;
+}
+
+.transactions-title {
+  margin: 0 0 1rem;
+}
+
+.transactions-search {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+.transaction-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.transaction-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+.transaction-row p {
+  margin: 0;
+}
+
+.income-transaction {
+  color: #15803d;
+  background-color: #f0fdf4;
+}
+
+.expense-transaction {
+  color: #b91c1c;
+  background-color: #fef2f2;
+}
