@@ -1,16 +1,55 @@
-# React + Vite
+# Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple expense tracker built with React and Vite. Add income or expense transactions, view your income, expenses, and balance totals, and search transactions by description or amount.
 
-Currently, two official plugins are available:
+Transactions are saved in the browser's `localStorage`, so they remain available after refreshing the page in the same browser. The data is not synced to other devices.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add income and expense transactions with an amount and description
+- See calculated income, expense, and balance totals
+- Search transactions by description or amount
+- Keep transaction data in the current browser using `localStorage`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the Oxlint configuration
+You need Node.js and npm installed.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Clone the repository:
+
+   ```sh
+   git clone https://github.com/BishalLamichhane777/ExpenseTracker.git
+   ```
+
+2. Go to the project folder:
+
+   ```sh
+   cd ExpenseTracker
+   ```
+
+3. Install dependencies:
+
+   ```sh
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```sh
+   npm run dev
+   ```
+
+Open the local URL printed in the terminal.
+
+## Available Scripts
+
+- `npm run dev` - Start the development server
+- `npm run build` - Build the app for production
+- `npm run preview` - Preview the production build locally
+- `npm run lint` - Run Oxlint
+
+## Built With
+
+- React
+- Vite
+- CSS
